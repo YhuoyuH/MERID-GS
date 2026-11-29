@@ -12,6 +12,8 @@ YuHao Yin · Zongji Wang · Yuanben Zhang · Biqing Li · Jiesong Bai · Junyi L
 
 </div>
 
+> **Version notice:** The paper linked here is an earlier version of this work. For the latest version, please refer to **FOVEA (Pattern Recognition resubmission)**.
+
 ## Introduction
 
 Official repository for [MERID-GS](https://arxiv.org/abs/2604.24053), a framework for few-shot low-light 360° novel view synthesis with 3D Gaussian Splatting.
